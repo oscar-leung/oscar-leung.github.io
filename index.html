@@ -84,16 +84,18 @@
         </div>
 
         <figure class="run" aria-label="2026 projects shown as a test run">
-          <figcaption class="run-head"><span>$ pytest projects/2026</span><span>Jul to Oct 2026</span></figcaption>
+          <figcaption class="run-head"><span>$ pytest projects/2026</span><span>Jul to Dec 2026</span></figcaption>
           <ol>
             <li><span class="r r-pass">PASS</span><span><span class="t">Job Radar</span><span class="d">precision 0.78, recall 0.80 on 60 hand labels</span></span></li>
             <li><span class="r r-pass">PASS</span><span><span class="t">labeleval</span><span class="d">eval toolkit with a pytest plugin</span></span></li>
+            <li><span class="r r-pass">PASS</span><span><span class="t">Contract QA, US checkpoints</span><span class="d">53+ hours of speed, reconnect and integration testing</span></span></li>
+            <li><span class="r r-pass">PASS</span><span><span class="t">Gotta Go restroom finder</span><span class="d">live React app with accessibility filters</span></span></li>
             <li><span class="r r-pass">PASS</span><span><span class="t">Upwork QA freelancing</span><span class="d">Top Rated, app and web testing contracts</span></span></li>
             <li><span class="r r-pass">PASS</span><span><span class="t">ISMP Davis campus page</span><span class="d">events, posters and mentor list kept current</span></span></li>
             <li><span class="r r-wip">BETA</span><span><span class="t">Retrace 0.5.0</span><span class="d">macOS day-summary app, 972 tests passing</span></span></li>
             <li><span class="r r-idea">IDEA</span><span><span class="t">CA Job Finder</span><span class="d">California-first job search, built on Job Radar</span></span></li>
           </ol>
-          <p class="run-foot"><b>4 passed</b>, 1 in beta, 1 idea</p>
+          <p class="run-foot"><b>6 passed</b>, 1 in beta, 1 idea</p>
         </figure>
       </div>
     </section>
@@ -110,7 +112,7 @@
             TypeScript, build test frameworks from scratch, and wire them into CI.
           </p>
           <p>
-            I also freelance as a QA tester on Upwork, and in 2026 I started building my own tools. Job Radar
+            I also freelance as a QA tester on Upwork and Test IO, evaluate AI-built web apps for the LinkedIn AI Trainer program, and in 2026 I started building my own tools. Job Radar
             is an AI agent that finds and scores job postings, and I tested it the way I'd test
             anything else: hand-labeled ground truth, precision and recall, and a judge model
             that checks every generated claim. Writing Selenium frameworks by hand long before AI
@@ -135,10 +137,34 @@
     <section class="block" id="experience">
       <div class="wrap">
         <h2>Experience</h2>
-        <p class="intro">Newest first. The 2026 section covers freelance contracts and the projects I built between jobs.</p>
+        <p class="intro">Newest first. The 2026 section covers contracts, freelance work and the projects I built between jobs. The <a href="/resume.html#cv">full CV</a> lists every role.</p>
 
-        <h3 class="era">Freelance and projects, 2026</h3>
+        <h3 class="era">Contracts, freelance and projects, 2026</h3>
         <ol class="tl">
+          <li>
+            <p class="tl-meta"><span class="when">Nov to Dec 2026</span><span>Contract</span></p>
+            <h3>QA tester, US checkpoints project <span class="org">confidential client</span></h3>
+            <ul>
+              <li>Ran 53+ hours of US-based checkpoint testing on an AI agent workspace: speed, reconnect, sign-up, privacy notice, and integrations with Gmail, Google Calendar, Google Sheets, Slack and Notion, across two rounds.</li>
+              <li>Timed iPhone network-drop and reconnect tests to 0.1 s using WebDriverAgent and Shortcuts on broadband, Wi-Fi and a mobile hotspot, then re-measured and delivered revised workbooks the same day.</li>
+              <li>Re-verified fixes in Safari, iPhone and Android against Jira tickets, with OBS screen recordings as evidence for every run.</li>
+            </ul>
+          </li>
+          <li>
+            <p class="tl-meta"><span class="when">Oct 2026 to present</span><span>LinkedIn, via GreenLight</span></p>
+            <h3>AI trainer <span class="org">web app evaluation</span></h3>
+            <ul>
+              <li>Compare AI-generated web apps side by side for the LinkedIn AI Trainer program, testing every requested feature (navigation, forms, booking flows, games, 3D models, downloads) and rating aesthetics, functionality and overall preference.</li>
+              <li>Write evidence-based, rubric-format justifications for each verdict; several have earned 5/5 reviewer scores.</li>
+            </ul>
+          </li>
+          <li>
+            <p class="tl-meta"><span class="when">Oct 2026 to present</span><span>Test IO</span></p>
+            <h3>Crowdsourced QA tester</h3>
+            <ul>
+              <li>Approved crowdtester on paid customer test cycles after finishing all six onboarding modules, including reproduction and cybersecurity.</li>
+            </ul>
+          </li>
           <li>
             <p class="tl-meta"><span class="when">Oct 2026</span><span class="pill pill-idea">Idea</span></p>
             <h3>CA Job Finder <span class="org">project in planning</span></h3>
@@ -323,11 +349,11 @@
         <div class="skills">
           <dl>
             <div class="skill-row"><dt>Languages</dt><dd>Python, Java, TypeScript, JavaScript, SQL, Bash, Tcl</dd></div>
-            <div class="skill-row"><dt>Test automation</dt><dd>Playwright, Selenium WebDriver, pytest, TestNG/JUnit, Appium, Espresso, JMeter, Page Object Model, API testing</dd></div>
-            <div class="skill-row"><dt>AI evaluation</dt><dd>LLM output grading with rubrics, red-teaming, hand-labeled eval sets, precision/recall, LLM-as-judge checks</dd></div>
+            <div class="skill-row"><dt>Test automation</dt><dd>Playwright, Selenium WebDriver, pytest, TestNG/JUnit, Appium, Espresso, JMeter, Page Object Model, API testing, accessibility testing (JAWS, VoiceOver), network-drop and reconnect testing, WebDriverAgent</dd></div>
+            <div class="skill-row"><dt>AI evaluation</dt><dd>LLM output grading with rubrics, red-teaming, hand-labeled eval sets, precision/recall, LLM-as-judge checks, bootstrap confidence intervals</dd></div>
           </dl>
           <dl>
-            <div class="skill-row"><dt>CI and tools</dt><dd>GitHub Actions, Jenkins, TeamCity, Docker, Git, Postman, Jira, Salesforce, Notion API</dd></div>
+            <div class="skill-row"><dt>CI and tools</dt><dd>GitHub Actions, Jenkins, TeamCity, Docker, Git, Postman, Jira, Salesforce, Notion API, Google Sheets API, Jama Connect, OBS</dd></div>
             <div class="skill-row"><dt>Cloud</dt><dd>Google Cloud Platform, PythonAnywhere, headless Chrome</dd></div>
             <div class="skill-row"><dt>Practices</dt><dd>Agile/Scrum, regression and E2E testing, process audits, TDD/BDD, technical writing</dd></div>
           </dl>
