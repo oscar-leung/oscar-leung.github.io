@@ -6,9 +6,10 @@
   --ink: #14213d;
   --muted: #56617a;
   --rule: #c9d0da;
-  --pass: #1f7a4d;
+  --field: #768299;
+  --pass: #1a6b43;
   --pass-soft: #dcefe4;
-  --wip: #9a6412;
+  --wip: #845510;
   --wip-soft: #f6ead3;
   --idea: #4b5fa8;
   --idea-soft: #e3e7f6;
@@ -41,6 +42,7 @@
     --ink: #e6eaf0;
     --muted: #a3aec2;
     --rule: #2c3852;
+    --field: #6b7893;
     --pass: #5bc48a;
     --pass-soft: #173a2a;
     --wip: #e7a94a;
@@ -57,6 +59,7 @@
   --ink: #e6eaf0;
   --muted: #a3aec2;
   --rule: #2c3852;
+  --field: #6b7893;
   --pass: #5bc48a;
   --pass-soft: #173a2a;
   --wip: #e7a94a;
@@ -139,7 +142,7 @@ a:hover { color: var(--pass); }
   text-decoration: none; border: 2px solid var(--ink); cursor: pointer; font-family: inherit;
 }
 .btn-solid { background: var(--ink); color: var(--paper); }
-.btn-solid:hover { background: var(--pass); border-color: var(--pass); color: #fff; }
+.btn-solid:hover { background: var(--pass); border-color: var(--pass); color: var(--paper); }
 .btn-line { background: transparent; color: var(--ink); }
 .btn-line:hover { border-color: var(--pass); color: var(--pass); }
 
@@ -172,6 +175,8 @@ a:hover { color: var(--pass); }
 .js .run li:nth-child(4) { animation-delay: 0.6s; }
 .js .run li:nth-child(5) { animation-delay: 0.75s; }
 .js .run li:nth-child(6) { animation-delay: 0.9s; }
+.js .run li:nth-child(7) { animation-delay: 1.05s; }
+.js .run li:nth-child(8) { animation-delay: 1.2s; }
 @keyframes line-in { to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .js .run li { animation: none; opacity: 1; transform: none; } }
 
@@ -255,7 +260,7 @@ form.msg { background: var(--surface); border: 1px solid var(--rule); border-rad
 .field label { font-weight: 700; font-size: 0.9rem; }
 .field input, .field textarea {
   font: inherit; color: var(--ink); background: var(--paper);
-  border: 1px solid var(--rule); border-radius: 8px; padding: 10px 12px; width: 100%;
+  border: 1px solid var(--field); border-radius: 8px; padding: 10px 12px; width: 100%;
 }
 .field input:focus, .field textarea:focus { outline: 3px solid var(--focus); outline-offset: 0; border-color: transparent; }
 .pair { display: grid; gap: 14px; }
