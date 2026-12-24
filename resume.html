@@ -232,8 +232,10 @@
     document.getElementById('actPrint').addEventListener('click', function () {
       // Printing a cross-frame PDF is blocked in most browsers, so hand the
       // document to a real tab and let the built-in viewer print it.
-      var w = window.open(DOCS[current].file, '_blank', 'noopener');
-      if (w) { toast('Opened in a new tab — use your browser’s print button.'); }
+      // No 'noopener' feature here: it makes window.open() return null even on
+      // success, which showed "Pop-up blocked" every time.
+      var w = window.open(DOCS[current].file, '_blank');
+      if (w) { w.opener = null; toast('Opened in a new tab — use your browser’s print button.'); }
       else   { toast('Pop-up blocked — open the document, then print.'); }
     });
 
