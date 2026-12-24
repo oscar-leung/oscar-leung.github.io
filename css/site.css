@@ -111,10 +111,12 @@ a:hover { color: var(--pass); }
 .menu a:hover { color: var(--ink); }
 .menu-btn { display: none; background: none; border: 1px solid var(--rule); color: var(--ink); font: inherit; font-weight: 600; font-size: var(--step--1); padding: 6px 12px; border-radius: 6px; cursor: pointer; }
 @media (max-width: 760px) {
-  .menu-btn { display: inline-block; }
-  .menu { display: none; position: absolute; top: 60px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--paper); border-bottom: 1px solid var(--rule); padding: 8px var(--gutter) 16px; }
-  .menu.open { display: flex; }
-  .menu a { display: block; padding: 10px 0; font-size: var(--step-0); }
+  .js .menu-btn { display: inline-block; }
+  .top .wrap { flex-wrap: wrap; height: auto; min-height: 60px; }
+  .menu { flex-wrap: wrap; gap: 4px 16px; padding-bottom: 10px; }
+  .js .menu { display: none; position: absolute; top: 60px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--paper); border-bottom: 1px solid var(--rule); padding: 8px var(--gutter) 16px; }
+  .js .menu.open { display: flex; }
+  .js .menu a { display: block; padding: 10px 0; font-size: var(--step-0); }
 }
 
 /* ---------- Hero ---------- */
@@ -209,8 +211,8 @@ section.block { padding: 72px 0; border-bottom: 1px solid var(--rule); }
 }
 .tl-meta { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-size: var(--step--1); color: var(--muted); margin: 0 0 4px; }
 .tl-meta time, .tl-meta .when { font-weight: 700; color: var(--ink); }
-.tl h3 { margin: 0 0 8px; font-size: 1.15rem; line-height: 1.35; font-weight: 700; }
-.tl h3 .org { font-weight: 500; color: var(--muted); }
+.tl h4 { margin: 0 0 8px; font-size: 1.15rem; line-height: 1.35; font-weight: 700; }
+.tl h4 .org { font-weight: 500; color: var(--muted); }
 .tl ul { margin: 0; padding-left: 1.1em; max-width: 46em; }
 .tl ul li { margin: 0 0 4px; }
 .pill { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; line-height: 1.6; }
