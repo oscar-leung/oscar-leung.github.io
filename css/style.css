@@ -1110,8 +1110,8 @@ body.party .project-card__icon {
 }
 
 .doc-foot { color: var(--text-muted); font-size: .85rem; }
-.doc-foot a { color: var(--accent); border-bottom: 1px solid transparent; }
-.doc-foot a:hover { border-bottom-color: var(--accent); }
+.doc-foot a { color: var(--accent); border-bottom: 1px solid currentColor; }
+.doc-foot a:hover { color: var(--accent-hi); }
 
 @media (max-width: 560px) {
   .doc-wrap { padding: 2rem 1.1rem 4rem; }

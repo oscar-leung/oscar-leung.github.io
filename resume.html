@@ -81,7 +81,7 @@
         <span class="doc-switch__meta">1 page</span>
       </button>
       <button class="doc-switch__btn" type="button" role="tab" id="tab-cv"
-              aria-selected="false" aria-controls="docpanel" data-doc="cv">
+              aria-selected="false" aria-controls="docpanel" data-doc="cv" tabindex="-1">
         Full CV
         <span class="doc-switch__meta">7 pages</span>
       </button>
@@ -127,6 +127,7 @@
 
     <p class="doc-foot">
       Prefer a copy? <a id="actSave" href="resume.pdf" download="Oscar_Leung_Resume.pdf">Save the PDF</a>.
+      <noscript>JavaScript is off, so here is the <a href="cv.pdf" type="application/pdf">full CV (PDF)</a> too.</noscript>
     </p>
 
   </main>
@@ -197,6 +198,7 @@
         var on = t.dataset.doc === key;
         t.classList.toggle('is-on', on);
         t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
         if (on) panel.setAttribute('aria-labelledby', t.id);
       });
 
@@ -204,15 +206,15 @@
         if (!frame) {
           frame = document.createElement('iframe');
           frame.className = 'doc-frame';
-          frame.title = 'Document viewer';
           preview.replaceWith(frame);
         }
+        frame.title = d.label + ' (PDF viewer)';
         // #view forces the built-in viewer rather than a save prompt
         frame.src = d.file + '#view=FitH';
       }
 
       if (history.replaceState) {
-        history.replaceState(null, '', key === 'resume' ? location.pathname : '#cv');
+        history.replaceState(null, '', location.pathname + location.search + (key === 'cv' ? '#cv' : ''));
       }
       document.title = d.label + ' | Oscar Leung';
     }
@@ -247,6 +249,10 @@
           function () { toast(url); }
         );
       } else { toast(url); }
+    });
+
+    window.addEventListener('hashchange', function () {
+      if (location.hash === '#cv' && current !== 'cv') render('cv');
     });
 
     render(location.hash === '#cv' ? 'cv' : 'resume');
