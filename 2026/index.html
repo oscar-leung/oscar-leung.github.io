@@ -18,11 +18,7 @@ section{padding:72px 0}
 p{max-width:62ch}
 a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
 
-<style>
 .hero{background:var(--deep);color:#fff;padding:56px 0 64px;min-height:78vh;display:flex;align-items:center}
 .hero .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
 .hero h1{font-size:clamp(44px,8vw,96px)}
@@ -32,7 +28,42 @@ a{color:inherit}
 .disc::after{content:"2026";position:absolute;inset:30%;border-radius:50%;background:var(--deep);display:grid;place-items:center;font:800 clamp(28px,5vw,52px) "Sofia Sans Condensed",sans-serif;color:#fff}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(max-width:760px){.hero .grid{grid-template-columns:1fr}.disc{max-width:260px;margin:0 auto}}
+
+.moments{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2px;background:var(--ink)}
+.m{background:var(--bg);padding:32px 24px}
+.m .big{font-size:clamp(48px,7vw,72px);color:var(--coral)}
+.m h2{font-size:26px;margin:8px 0}
+.m p{color:var(--soft);margin:0}
+
+.feature{background:var(--coral);color:#140806}
+.feature .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.feature h2{font-size:clamp(36px,6vw,64px)}
+.mock{background:#140806;color:#fff;border-radius:16px;padding:20px;font-size:15px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.mock .bar{display:flex;gap:6px;margin-bottom:14px}.mock .bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.mock .bar i:nth-child(2){background:#febc2e}.mock .bar i:nth-child(3){background:#28c840}
+.row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.row b{color:var(--sun)}
+@media(max-width:760px){.feature .grid{grid-template-columns:1fr}}
+
+.radar{background:var(--deep);color:#fff}
+.radar h2{font-size:clamp(36px,6vw,64px);margin-bottom:18px}
+.bars{display:grid;gap:14px;max-width:760px;margin-top:28px}
+.bars div{display:grid;grid-template-columns:9em minmax(0,1fr) 4em;gap:12px;align-items:center;font-size:15px}
+.bars span.t{height:22px;background:rgba(255,255,255,.12);border-radius:4px;overflow:hidden}
+.bars span.t i{display:block;height:100%;background:var(--sun)}
+
+.timeline{display:grid;gap:0;border-left:4px solid var(--coral);margin-left:8px}
+.ev{padding:0 0 28px 24px;position:relative}
+.ev::before{content:"";position:absolute;left:-12px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--coral)}
+.ev b{display:block;font:800 24px "Sofia Sans Condensed",sans-serif}
+.ev span{color:var(--soft)}
+
+.end{background:var(--sun);color:#140f00;text-align:left}
+.end h2{font-size:clamp(40px,7vw,80px)}
+.end a{font-weight:600}
 </style>
+</head>
+<body>
+
 <header class="hero">
   <div class="wrap grid">
     <div>
@@ -43,13 +74,7 @@ a{color:inherit}
   </div>
 </header>
 
-<style>
-.moments{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2px;background:var(--ink)}
-.m{background:var(--bg);padding:32px 24px}
-.m .big{font-size:clamp(48px,7vw,72px);color:var(--coral)}
-.m h2{font-size:26px;margin:8px 0}
-.m p{color:var(--soft);margin:0}
-</style>
+<main>
 <section>
   <div class="wrap">
     <h2 style="font-size:clamp(32px,5vw,52px);margin-bottom:28px">My year in numbers</h2>
@@ -57,16 +82,6 @@ a{color:inherit}
   </div>
 </section>
 
-<style>
-.feature{background:var(--coral);color:#140806}
-.feature .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
-.feature h2{font-size:clamp(36px,6vw,64px)}
-.mock{background:#140806;color:#fff;border-radius:16px;padding:20px;font-size:15px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
-.mock .bar{display:flex;gap:6px;margin-bottom:14px}.mock .bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.mock .bar i:nth-child(2){background:#febc2e}.mock .bar i:nth-child(3){background:#28c840}
-.row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
-.row b{color:var(--sun)}
-@media(max-width:760px){.feature .grid{grid-template-columns:1fr}}
-</style>
 <section class="feature">
   <div class="wrap grid">
     <div>
@@ -82,14 +97,6 @@ a{color:inherit}
   </div>
 </section>
 
-<style>
-.radar{background:var(--deep);color:#fff}
-.radar h2{font-size:clamp(36px,6vw,64px);margin-bottom:18px}
-.bars{display:grid;gap:14px;max-width:760px;margin-top:28px}
-.bars div{display:grid;grid-template-columns:9em minmax(0,1fr) 4em;gap:12px;align-items:center;font-size:15px}
-.bars span.t{height:22px;background:rgba(255,255,255,.12);border-radius:4px;overflow:hidden}
-.bars span.t i{display:block;height:100%;background:var(--sun)}
-</style>
 <section class="radar">
   <div class="wrap">
     <h2>Job Radar: an AI agent I graded like a product</h2>
@@ -98,13 +105,6 @@ a{color:inherit}
   </div>
 </section>
 
-<style>
-.timeline{display:grid;gap:0;border-left:4px solid var(--coral);margin-left:8px}
-.t{padding:0 0 28px 24px;position:relative}
-.t::before{content:"";position:absolute;left:-12px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--coral)}
-.t b{display:block;font:800 24px "Sofia Sans Condensed",sans-serif}
-.t span{color:var(--soft)}
-</style>
 <section>
   <div class="wrap">
     <h2 style="font-size:clamp(32px,5vw,52px);margin-bottom:28px">How the year went</h2>
@@ -112,11 +112,6 @@ a{color:inherit}
   </div>
 </section>
 
-<style>
-.end{background:var(--sun);color:#140f00;text-align:left}
-.end h2{font-size:clamp(40px,7vw,80px)}
-.end a{font-weight:600}
-</style>
 <section class="end">
   <div class="wrap">
     <h2>2027: ship more, test smarter.</h2>
@@ -124,6 +119,7 @@ a{color:inherit}
     <p><a href="https://oscar-leung.github.io">oscar-leung.github.io</a></p>
   </div>
 </section>
+</main>
 
 <script>
 {
@@ -132,7 +128,7 @@ document.getElementById('moments').innerHTML=M.map(m=>`<div class="m"><div class
 const B=[["Precision",78,"0.78"],["Recall",80,"0.80"],["v1 hit rate",3,"1/35"]];
 document.getElementById('bars').innerHTML=B.map(b=>`<div><span>${b[0]}</span><span class="t"><i style="width:${b[1]}%"></i></span><span>${b[2]}</span></div>`).join('');
 const T=[["Winter","Kept evaluating AI coding models and learned what good rubrics look like."],["June","Moved to Davis and started over in a new city."],["October","Built Job Radar in a 10-day sprint and gave it a real eval suite."],["November","Took on a mobile app QA contract and started building Retrace."],["December","Dogfooding Retrace found 3 bugs that 972 tests missed. Getting it ready for launch."]];
-document.getElementById('tl').innerHTML=T.map(t=>`<div class="t"><b>${t[0]}</b><span>${t[1]}</span></div>`).join('');
+document.getElementById('tl').innerHTML=T.map(t=>`<div class="ev"><b>${t[0]}</b><span>${t[1]}</span></div>`).join('');
 }
 </script>
 </body>
